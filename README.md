@@ -1,5 +1,5 @@
-This is a simple program that displays “Hello, World!” on the screen.
-It serves as a first example of a C program that can be compiled and run.
-The program starts, prints its message, and then finishes.
-The user does not need to enter any information.
-It introduces the basic process of running a program.
+This program displays a greeting such as “Hello, C!” and a welcome message.
+It gives the program a title and explains its purpose using comments in the code.
+When run, it prints the messages one after another.
+The user does not need to provide any input.
+It is a small example of a program that introduces itself.
